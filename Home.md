@@ -24,5 +24,5 @@ follow the steps as below:
 * warning!!, do not try this 
 * once you try, try it out!!
 
-## concant
+## contact
 QQ:57558865
