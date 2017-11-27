@@ -15,14 +15,14 @@ follow the steps as below:
 4. try to make and install with wingw32-make and wingw32-make install
 
 ## Version
-opencv3.3
-JDK 1.8
-Android SDK 26
+- opencv3.3
+- JDK 1.8
+- Android SDK 26
 
 ## comments
-the whole generation process is tough!
-warning!!, do not try this 
-once you try, try it out!!
+* the whole generation process is tough!
+* warning!!, do not try this 
+* once you try, try it out!!
 
 ## concant
 QQ:57558865
