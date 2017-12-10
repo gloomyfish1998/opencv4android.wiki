@@ -5,7 +5,13 @@ Welcome to the opencv4android wiki!
 refer to this tutorial as reference
 http://blog.csdn.net/jia20003/article/details/53126321
 
-## How to generate
+##Features
+1. all official features in opencv3.3
+2. custom feature - xfeature2d, dnn
+3. custom JavaCameraView support android display mode LANDSCAPE,PORTRAIT
+4. some images for testing
+
+## How To Generate
 in order to generate the opencv4android Java SDK, you must be familial with java + android + Opencv + cmake + wingw
 
 follow the steps as below:
@@ -19,10 +25,10 @@ follow the steps as below:
 - JDK 1.8
 - Android SDK 26
 
-## comments
+## Comments
 * the whole generation process is tough!
 * warning!!, do not try this 
 * once you try, try it out!!
 
-## contact
+## Contact
 QQ:57558865
