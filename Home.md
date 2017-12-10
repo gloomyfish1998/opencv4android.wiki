@@ -5,7 +5,7 @@ Welcome to the opencv4android wiki!
 refer to this tutorial as reference
 http://blog.csdn.net/jia20003/article/details/53126321
 
-##Features
+## Features
 1. all official features in opencv3.3
 2. custom feature - xfeature2d, dnn
 3. custom JavaCameraView support android display mode LANDSCAPE,PORTRAIT
